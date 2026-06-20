@@ -15,7 +15,7 @@
     "@nuxtjs/axios": "^5.11.0",
     "amazon-cognito-identity-js": "^4.3.3",
     "aws-amplify": "^3.0.23",
-    "nuxt": "^2.13.3",
+    "nuxt": "^4.4.8",
     "nuxt-buefy": "^0.3.31"
   },
   "devDependencies": {
